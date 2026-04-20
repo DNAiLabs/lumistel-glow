@@ -57,6 +57,16 @@ export default {
           border: "hsl(var(--sidebar-border))",
           ring: "hsl(var(--sidebar-ring))",
         },
+        onyx: {
+          DEFAULT: "hsl(var(--onyx))",
+          deep: "hsl(var(--onyx-deep))",
+        },
+        ember: {
+          DEFAULT: "hsl(var(--ember))",
+          glow: "hsl(var(--ember-glow))",
+        },
+        cream: "hsl(var(--cream))",
+        gold: "hsl(var(--gold))",
       },
       borderRadius: {
         lg: "var(--radius)",
@@ -64,20 +74,8 @@ export default {
         sm: "calc(var(--radius) - 4px)",
       },
       fontFamily: {
-        display: ['"Cormorant Garamond"', 'serif'],
-        sans: ['Inter', 'system-ui', 'sans-serif'],
-      },
-      colors: {
-        onyx: {
-          DEFAULT: 'hsl(var(--onyx))',
-          deep: 'hsl(var(--onyx-deep))',
-        },
-        ember: {
-          DEFAULT: 'hsl(var(--ember))',
-          glow: 'hsl(var(--ember-glow))',
-        },
-        cream: 'hsl(var(--cream))',
-        gold: 'hsl(var(--gold))',
+        display: ['"Cormorant Garamond"', "serif"],
+        sans: ["Inter", "system-ui", "sans-serif"],
       },
       keyframes: {
         "accordion-down": { from: { height: "0" }, to: { height: "var(--radix-accordion-content-height)" } },
