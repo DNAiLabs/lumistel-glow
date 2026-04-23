@@ -4,6 +4,12 @@ import medusa from "@/assets/candle-medusa.jpg";
 import puppy from "@/assets/candle-puppy.jpg";
 import books from "@/assets/candle-books.jpg";
 
+const featured = [
+  { img: medusa, name: "Medusa", tag: "Mythology", slug: "medusa", offset: "translate-y-12" },
+  { img: puppy, name: "A Cute Puppy", tag: "Pet", slug: "a-cute-puppy", offset: "" },
+  { img: books, name: "Vintage Books", tag: "Library", slug: "vintage-book-set", offset: "translate-y-20" },
+];
+
 const Hero = () => {
   return (
     <section className="relative min-h-screen pt-20 overflow-hidden vignette grain">
@@ -18,9 +24,7 @@ const Hero = () => {
 
       <div className="relative max-w-[1500px] mx-auto px-6 lg:px-12 pt-24 pb-32 grid lg:grid-cols-12 gap-12 items-center min-h-[calc(100vh-5rem)]">
         <div className="lg:col-span-6 space-y-8 animate-fade-up">
-          <p className="text-[10px] uppercase tracking-[0.5em] text-ember">
-            Volume I — The Sculpted Light
-          </p>
+          <p className="text-[10px] uppercase tracking-[0.5em] text-ember">Volume I — The Sculpted Light</p>
           <h1 className="font-display text-6xl md:text-7xl lg:text-8xl leading-[0.95] text-cream text-balance">
             Light, but <em className="text-ember">made</em> by hand.
           </h1>
@@ -37,23 +41,19 @@ const Hero = () => {
               <span className="w-0 group-hover:w-8 h-px bg-onyx transition-all duration-500" />
             </Link>
             <Link
-              to="/club"
+              to="/creations"
               className="text-[11px] uppercase tracking-[0.3em] text-cream border-b border-ember/40 pb-1 hover:border-ember transition-colors"
             >
-              Join The Club
+              Browse Creations
             </Link>
           </div>
         </div>
 
         <div className="lg:col-span-6 grid grid-cols-3 gap-3 lg:gap-4">
-          {[
-            { img: medusa, name: "Medusa", tag: "Mythology", offset: "translate-y-12" },
-            { img: puppy, name: "A Cute Puppy", tag: "Pet", offset: "" },
-            { img: books, name: "Vintage Books", tag: "Library", offset: "translate-y-20" },
-          ].map((p, i) => (
+          {featured.map((p, i) => (
             <Link
               key={p.name}
-              to={`/product/${p.name.toLowerCase().replace(/\s+/g, "-")}`}
+              to={`/product/${p.slug}`}
               className={`group block ${p.offset} animate-fade-up`}
               style={{ animationDelay: `${0.3 + i * 0.15}s` }}
             >
