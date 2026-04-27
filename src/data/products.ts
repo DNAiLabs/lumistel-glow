@@ -18,12 +18,17 @@ import phone from "@/assets/candle-phone.jpg";
 import skull from "@/assets/candle-skull.jpg";
 import column from "@/assets/candle-column.jpg";
 import grapes from "@/assets/candle-grapes.jpg";
+import bear from "@/assets/candle-bear.jpg";
+import pillarClassic from "@/assets/candle-pillar-classic.jpg";
+import medusaSerpent from "@/assets/candle-medusa-serpent.jpg";
+import peonyBloom from "@/assets/candle-peony-bloom.jpg";
+import roseBloom from "@/assets/candle-rose-bloom.jpg";
 
 export type Product = {
   id: string;
   slug: string;
   name: string;
-  collection: "Mythology" | "Animals" | "Botanical" | "Everyday Items";
+  collection: "Mythology" | "Animals" | "Botanical" | "The Sculptural Collection";
   subcategory?: string;
   breed?: string;
   price: number;
@@ -51,6 +56,17 @@ export const products: Product[] = [
     scent: "Smoked oud, black fig, papyrus",
     story: "Hand-sculpted in our atelier, the Medusa bust is cast in matte onyx soy-beeswax blend and finished with imperfect flecks of 24k gold leaf. A single, slow-burning wood wick crowns the serpents.",
     inStock: 8,
+  },
+  {
+    id: "medusa-serpent", slug: "medusa-serpent",
+    name: "Medusa — The Serpent Variant",
+    collection: "Mythology", subcategory: "Greek",
+    price: 156, image: medusaSerpent,
+    material: ["Soy", "Beeswax"], color: ["Onyx", "Gold"],
+    height: 22, width: 15, length: 13, burnHours: 56,
+    scent: "Black fig, smoked oud, papyrus, leather",
+    story: "Our intricate serpent variant: every snake is hand-sculpted scale-by-scale, writhing from her crown. Cast in deepest matte onyx with pewter-finish serpents and gold leaf eyes — the most coveted piece in our atelier.",
+    inStock: 4,
   },
   {
     id: "athena", slug: "athena",
@@ -106,6 +122,17 @@ export const products: Product[] = [
     scent: "Cashmere musk, white amber, fig leaf",
     story: "Every wrinkle and fold sculpted by hand in unfiltered beeswax. The patient companion that never sheds.",
     inStock: 11,
+  },
+  {
+    id: "bear-geometric", slug: "geometric-bear",
+    name: "Geometric Bear — Faceted Onyx Sculpture",
+    collection: "Animals", subcategory: "Bear",
+    price: 92, image: bear,
+    material: ["Soy"], color: ["Onyx", "Gold"],
+    height: 17, width: 13, length: 14, burnHours: 40,
+    scent: "Smoked cedar, black pepper, vetiver",
+    story: "A modern, low-poly bear cast in matte onyx soy wax, every facet hand-finished. The contemporary art object for desks, shelves and reading nooks.",
+    inStock: 8,
   },
   {
     id: "poodle", slug: "poodle",
@@ -164,19 +191,30 @@ export const products: Product[] = [
   },
   {
     id: "peony", slug: "peony-bloom",
-    name: "Peony Bloom — Pink Petal Vessel",
+    name: "Peony Bloom — Multi-Layered Blossom",
     collection: "Botanical", subcategory: "Peony",
-    price: 82, image: peony,
+    price: 86, image: peonyBloom,
     material: ["Soy"], color: ["Pink", "Cream"],
     height: 12, width: 14, length: 14, burnHours: 38,
     scent: "Pink peony, lychee, fresh sorbet",
-    story: "Layers of hand-tinted pink petals wrap a cream soy core. Spring captured in wax.",
+    story: "Dozens of hand-tinted blush petals layered around a glowing coral heart. A peony in eternal full bloom — spring captured in wax.",
     inStock: 9,
+  },
+  {
+    id: "rose-bloom", slug: "rose-bloom",
+    name: "English Rose — Crimson Bloom",
+    collection: "Botanical", subcategory: "Rose",
+    price: 78, image: roseBloom,
+    material: ["Soy", "Beeswax"], color: ["Red", "Burgundy", "Gold"],
+    height: 13, width: 15, length: 15, burnHours: 42,
+    scent: "Bulgarian rose, blackcurrant, oud, smoked plum",
+    story: "An English garden rose in full bloom, every velvet petal hand-sculpted in deep crimson with gold leaf flecks. Burns from the heart outward.",
+    inStock: 7,
   },
   {
     id: "books", slug: "vintage-book-set",
     name: "Vintage Book Set — Three-Volume Library",
-    collection: "Everyday Items", subcategory: "Library",
+    collection: "The Sculptural Collection", subcategory: "Library",
     price: 148, image: books,
     material: ["Soy"], color: ["Burgundy", "Cream", "Gold"],
     height: 22, width: 14, length: 18, burnHours: 64,
@@ -187,7 +225,7 @@ export const products: Product[] = [
   {
     id: "pillars", slug: "pillars",
     name: "Pillars — The Triptych",
-    collection: "Everyday Items", subcategory: "Pillar",
+    collection: "The Sculptural Collection", subcategory: "Pillar",
     price: 96, image: pillars,
     material: ["Beeswax"], color: ["Cream"],
     height: 25, width: 7, length: 7, burnHours: 80,
@@ -198,7 +236,7 @@ export const products: Product[] = [
   {
     id: "column", slug: "marble-column",
     name: "Marble Column — Architectural Pillar",
-    collection: "Everyday Items", subcategory: "Pillar",
+    collection: "The Sculptural Collection", subcategory: "Pillar",
     price: 72, image: column,
     material: ["Soy"], color: ["Cream"],
     height: 28, width: 8, length: 8, burnHours: 70,
@@ -207,9 +245,20 @@ export const products: Product[] = [
     inStock: 13,
   },
   {
+    id: "pillar-classic", slug: "classic-pillar",
+    name: "The Classic Pillar — Fluted Beeswax Column",
+    collection: "The Sculptural Collection", subcategory: "Pillar",
+    price: 68, image: pillarClassic,
+    material: ["Beeswax"], color: ["Cream"],
+    height: 26, width: 7, length: 7, burnHours: 72,
+    scent: "Pure beeswax, unscented",
+    story: "A timeless fluted column in unfiltered beeswax — the architectural foundation of any room. Burns slow, clean and golden.",
+    inStock: 14,
+  },
+  {
     id: "tooth", slug: "the-tooth",
     name: "The Tooth — Anatomical Study",
-    collection: "Everyday Items", subcategory: "Curio",
+    collection: "The Sculptural Collection", subcategory: "Curio",
     price: 58, image: tooth,
     material: ["Soy"], color: ["Cream", "Gold"],
     height: 10, width: 7, length: 7, burnHours: 22,
@@ -220,7 +269,7 @@ export const products: Product[] = [
   {
     id: "skull", slug: "gilded-skull",
     name: "Gilded Skull — Memento Mori",
-    collection: "Everyday Items", subcategory: "Curio",
+    collection: "The Sculptural Collection", subcategory: "Curio",
     price: 112, image: skull,
     material: ["Soy", "Beeswax"], color: ["Cream", "Gold"],
     height: 16, width: 13, length: 18, burnHours: 50,
@@ -231,7 +280,7 @@ export const products: Product[] = [
   {
     id: "hand", slug: "the-hand",
     name: "The Hand — Cream Beeswax Anatomy",
-    collection: "Everyday Items", subcategory: "Curio",
+    collection: "The Sculptural Collection", subcategory: "Curio",
     price: 84, image: hand,
     material: ["Beeswax"], color: ["Cream"],
     height: 22, width: 8, length: 10, burnHours: 40,
@@ -242,7 +291,7 @@ export const products: Product[] = [
   {
     id: "phone", slug: "rotary-phone",
     name: "Rotary Phone — Burgundy Lacquer",
-    collection: "Everyday Items", subcategory: "Object",
+    collection: "The Sculptural Collection", subcategory: "Object",
     price: 132, image: phone,
     material: ["Soy"], color: ["Burgundy", "Red", "Gold"],
     height: 18, width: 16, length: 22, burnHours: 56,
@@ -263,7 +312,7 @@ export const products: Product[] = [
   },
 ];
 
-export const collections = ["Mythology", "Animals", "Botanical", "Everyday Items"] as const;
+export const collections = ["Mythology", "Animals", "Botanical", "The Sculptural Collection"] as const;
 
 export const getProduct = (slug: string) => products.find((p) => p.slug === slug);
 export const getRelated = (p: Product, count = 3) =>

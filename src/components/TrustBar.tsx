@@ -1,10 +1,10 @@
 import { Instagram } from "lucide-react";
 
 const links = [
-  { name: "Instagram", handle: "@lumistel.atelier", url: "#" },
-  { name: "Pinterest", handle: "lumistel · 12k followers", url: "#" },
-  { name: "Etsy", handle: "Star Seller · 2,400+ reviews", url: "#" },
-  { name: "Faire", handle: "Wholesale · Best of 2024", url: "#" },
+  { name: "Instagram", handle: "@lumistel.atelier", url: "https://www.instagram.com/lumistel_candles/" },
+  { name: "Pinterest", handle: "lumistel · curated boards", url: "https://www.pinterest.com/lumistel_candles/" },
+  { name: "Etsy", handle: "Star Seller · LUMISTEL", url: "https://www.etsy.com/shop/LUMISTEL" },
+  { name: "Faire", handle: "Wholesale · Available", url: "https://www.faire.com" },
 ];
 
 const TrustBar = () => (
@@ -18,6 +18,8 @@ const TrustBar = () => (
           <a
             key={l.name}
             href={l.url}
+            target="_blank"
+            rel="noopener noreferrer"
             className="group flex items-center gap-3 text-cream hover:text-ember transition-colors duration-500"
           >
             {l.name === "Instagram" && <Instagram className="w-4 h-4" />}

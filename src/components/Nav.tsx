@@ -27,7 +27,9 @@ const Nav = () => {
     <header
       className={cn(
         "fixed top-0 inset-x-0 z-50 transition-all duration-700",
-        scrolled ? "bg-background/85 backdrop-blur-xl border-b border-border/40" : "bg-transparent"
+        scrolled
+          ? "bg-background/70 backdrop-blur-md border-b border-border/40"
+          : "bg-background/30 backdrop-blur-md"
       )}
     >
       <div className="max-w-[1500px] mx-auto px-6 lg:px-12 h-20 flex items-center justify-between gap-4">

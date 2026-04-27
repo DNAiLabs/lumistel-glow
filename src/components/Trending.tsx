@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 import { products } from "@/data/products";
 
-const trendingSlugs = ["pillars", "botanical-flowers", "the-tooth", "gilded-skull", "single-rose", "midnight-cat"];
+const trendingSlugs = ["medusa-serpent", "geometric-bear", "rose-bloom", "classic-pillar", "french-bulldog", "peony-bloom"];
 
 const Trending = () => {
   const items = trendingSlugs
