@@ -138,6 +138,15 @@ const ProductDetail = () => {
                 </button>
               </div>
 
+              <a
+                href="https://www.etsy.com/shop/LUMISTEL"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="block w-full text-center border border-ember/60 text-ember px-8 py-3.5 text-[11px] uppercase tracking-[0.3em] hover:bg-ember hover:text-onyx transition-colors duration-500 mb-8"
+              >
+                Buy on Etsy →
+              </a>
+
               <div className="grid grid-cols-3 gap-4 pt-8 border-t border-border/60">
                 <Trust icon={<Truck className="w-4 h-4" />} label="Free shipping" sub="Over $120" />
                 <Trust icon={<Flame className="w-4 h-4" />} label="Hand-poured" sub="Small batches" />

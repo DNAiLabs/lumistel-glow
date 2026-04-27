@@ -25,12 +25,12 @@ const Hero = () => {
       <div className="relative max-w-[1500px] mx-auto px-6 lg:px-12 pt-24 pb-32 grid lg:grid-cols-12 gap-12 items-center min-h-[calc(100vh-5rem)]">
         <div className="lg:col-span-6 space-y-8 animate-fade-up">
           <p className="text-[10px] uppercase tracking-[0.5em] text-ember">Volume I — The Sculpted Light</p>
-          <h1 className="font-display text-6xl md:text-7xl lg:text-8xl leading-[0.95] text-cream text-balance">
-            Light, but <em className="text-ember">made</em> by hand.
+          <h1 className="font-display-uniform text-5xl md:text-7xl lg:text-[5.75rem] leading-[1.02] text-cream text-balance">
+            The Art of Atmospheric Living.
           </h1>
           <p className="text-base md:text-lg text-muted-foreground max-w-md leading-relaxed">
-            Sculptural candles cast from clay, poured in beeswax and soy, finished
-            with gold leaf. Each piece is an object first — a flame, second.
+            Sculptural luxury hand-poured in Los Angeles. Elevate your sanctuary
+            with our signature silhouettes — each piece an object first, a flame second.
           </p>
           <div className="flex items-center gap-6 pt-4">
             <Link

@@ -7,6 +7,15 @@ const Footer = () => (
           Sculptural candles, hand-poured in small batches. Every piece begins as a drawing,
           becomes a mold, and ends as light in your home.
         </p>
+        <p className="text-[11px] uppercase tracking-[0.3em] text-ember mt-6">
+          Hand-poured in Los Angeles · Wholesale Available
+        </p>
+        <div className="flex items-center gap-5 mt-5 text-[10px] uppercase tracking-[0.3em] text-muted-foreground">
+          <a href="https://www.etsy.com/shop/LUMISTEL" target="_blank" rel="noopener noreferrer" className="hover:text-ember transition-colors">Etsy</a>
+          <a href="https://www.pinterest.com/lumistel_candles/" target="_blank" rel="noopener noreferrer" className="hover:text-ember transition-colors">Pinterest</a>
+          <a href="https://www.instagram.com/lumistel_candles/" target="_blank" rel="noopener noreferrer" className="hover:text-ember transition-colors">Instagram</a>
+          <a href="mailto:hello@lumistel.com" className="hover:text-ember transition-colors">Wholesale</a>
+        </div>
         <div className="gold-divider w-32 mt-8" />
       </div>
       <div>

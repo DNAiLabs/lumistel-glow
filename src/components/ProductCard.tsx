@@ -8,7 +8,7 @@ const ProductCard = ({ p }: { p: Product }) => {
   return (
     <div className="group block hover-lift">
       <Link to={`/product/${p.slug}`} className="block">
-        <div className="relative aspect-[4/5] overflow-hidden bg-onyx mb-5 product-shadow">
+        <div className="relative aspect-[4/5] overflow-hidden bg-onyx mb-5 product-shadow inner-glow-hover">
           <img
             src={p.image}
             alt={p.name}
